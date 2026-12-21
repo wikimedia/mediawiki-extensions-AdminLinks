@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"adminlinks": "منتظم لنک",
+	"adminlinks-desc": "[[Special:AdminLinks|خاص صفحہ]] شامل کریندی ہے جیندے وچ منتظماں کیتے مددگار لنک ہوندن",
+	"adminlinks_documentation": "$1 دستاویزات",
+	"adminlinks_general": "عمومی",
+	"adminlinks_editsidebar": "سائیڈ بار سودھو",
+	"adminlinks_editcss": "CSS فائل سودھو",
+	"adminlinks_editmainpagename": "مکھ صفحے دا ناں سودھو",
+	"adminlinks_users": "ورتن آلے",
+	"adminlinks_browsesearch": "ݙیکھو تے ڳولو",
+	"adminlinks_importexport": "درآمد تے برآمد",
+	"action-adminlinks": "منتظم لنک ݙیکھو",
+	"right-adminlinks": "[[Special:AdminLinks|منتظم لنکاں]] دا لنک ویکھو"
+}
